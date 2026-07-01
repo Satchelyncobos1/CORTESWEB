@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Departamento de Cortés - Honduras</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+<nav>
+  <a class="logo" href="#hero"> Cortés, HN</a>
+  <ul>
+    <li><a href="#municipios">Municipios</a></li>
+    <li><a href="#comida">Gastronomía</a></li>
+    <li><a href="#folclore">Folcklore</a></li>
+    <li><a href="#etnias">Etnias</a></li>
+    <li><a href="#turismo">Turismo</a></li>
+    <li><a href="#ubicacion">Mapa</a></li>
+  </ul>
+</nav>
+
+
+<section id="hero">
+  <div class="hero-badge">Honduras · Departamento de Cortés</div>
+  <h1>Tierra de <span>Progreso</span><br>y Cultura Viva</h1>
+  <p>El corazón industrial y multicultural de Honduras, donde la riqueza natural se encuentra con la diversidad humana en la costa del Caribe.</p>
+  <div class="hero-flags">🇭🇳  </div>
+</section>
+
+
+<div class="stats-bar">
+  <div class="stat reveal">
+    <span class="num">12</span>
+    <span class="lbl">Municipios</span>
+  </div>
+  <div class="stat reveal">
+    <span class="num">1.6M+</span>
+    <span class="lbl">Habitantes</span>
+  </div>
+  <div class="stat reveal">
+    <span class="num">3,954 km²</span>
+    <span class="lbl">Extensión territorial</span>
+  </div>
+  <div class="stat reveal">
+    <span class="num">1893</span>
+    <span class="lbl">Año de fundación</span>
+  </div>
+  <div class="stat reveal">
+    <span class="num">San Pedro Sula</span>
+    <span class="lbl">Ciudad capital</span>
+  </div>
+</div>
+
+
+<div id="municipios" style="background:var(--light); padding: 2px;">
+  <section style="max: width 1800px;0px; margin:0 auto;">
+    <div class="section-eyebrow reveal"><span>División Política</span></div>
+    <h2 class="reveal">Los 12 Municipios de Cortés</h2>
+    <div class="divider reveal"></div>
+    <p class="lead reveal">El departamento de Cortés está dividido en 12 municipios, siendo San Pedro Sula la capital y la segunda ciudad más grande de Honduras, reconocida como el principal centro industrial del país.</p>
+    <div class="muni-grid">
+      <div class="muni-card reveal"><span class="icon"></span>San Pedro Sula</div>
+      <div class="muni-card reveal"><span class="icon"></span>Puerto Cortés</div>
+      <div class="muni-card reveal"><span class="icon"></span>Choloma</div>
+      <div class="muni-card reveal"><span class="icon"></span>La Lima</div>
+      <div class="muni-card reveal"><span class="icon"></span>Villanueva</div>
+      <div class="muni-card reveal"><span class="icon"></span>Omoa</div>
+      <div class="muni-card reveal"><span class="icon"></span>Puerto Cortés</div>
+      <div class="muni-card reveal"><span class="icon"></span>San Manuel</div>
+      <div class="muni-card reveal"><span class="icon"></span>Santa Cruz de Yojoa</div>
+      <div class="muni-card reveal"><span class="icon"></span>Pimienta</div>
+      <div class="muni-card reveal"><span class="icon"></span>Potrerillos</div>
+      <div class="muni-card reveal"><span class="icon"></span>San Antonio de Cortés</div>
+    </div>
+  </section>
+</div>
+
+
+<section id="comida">
+  <div class="section-eyebrow reveal"><span>Gastronomía Típica</span></div>
+  <h2 class="reveal">Sabores de Cortés</h2>
+  <div class="divider reveal"></div>
+  <p class="lead reveal">La cocina de Cortés combina las tradiciones indígenas con influencias garífunas, caribeñas y mestizas. Cada plato cuenta la historia de su gente.</p>
+
+  
+  <div class="tabs reveal">
+    <button class="tab-btn active" onclick="showTab('comidas')"> Comidas</button>
+    <button class="tab-btn" onclick="showTab('bebidas')"> Bebidas</button>
+  </div>
+
+  <div id="comidas" class="tab-content active">
+    <div class="food-grid">
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Baleada</h3> <img src="img/baleada.png" alt="">
+          <p>Tortilla de harina rellena de frijoles refritos, mantequilla y queso rallado. El platillo más emblemático de Honduras, muy popular en Cortés.</p>
+          <span class="tag">Desayuno</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Tapado Caribeño</h3> <img src="img/b65e26e806f569752cc4732bd374475c.jpg" alt="">
+          <p>Guiso de mariscos y pescado cocido en leche de coco con verduras y plátano. Plato típico de la costa caribeña, influencia garífuna.</p>
+          <span class="tag">Garífuna</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Sopa de Caracol</h3><img src="img/972A40D7-0C7B-4429-B183-F5D90183AD56-e1615927723123.png" alt="">
+          <p>Sopa preparada con caracol de mar, leche de coco, yuca y especias. Considerada afrodisíaca y símbolo de la cultura costera hondureña.</p>
+          <span class="tag">Mar & Costa</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Carne Asada con Tajadas</h3><img src="img/ed5b76a4853f36583c367f3d21fedb6d.jpg" alt="">
+          <p>Carne de res a la parrilla acompañada de tajadas de plátano verde frito y chimol (pico de gallo hondureño).</p>
+          <span class="tag">Almuerzo</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Tamales de Maíz</h3> <img src="img/Tamal.jpg" alt="">
+          <p>Masa de maíz rellena de pollo o cerdo con recado especial, envueltos en hoja de plátano y cocidos al vapor. Tradicionales en fiestas.</p>
+          <span class="tag">Festividades</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Sopa de Mondongo</h3><img src="img/Sopa-de-mondongo.jpg" alt="">
+          <p>Caldo sustancioso hecho con panza de res, vegetales y hierbas aromáticas. Muy apreciada como reconfortante en la región.</p>
+          <span class="tag">Tradicional</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="bebidas" class="tab-content">
+    <div class="food-grid">
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Agua de Coco</h3><img src="img/istockphoto-1398144577-612x612.jpg" alt="">
+          <p>Bebida natural del coco fresco, muy abundante en la región costera de Cortés. Refrescante y llena de electrolitos naturales.</p>
+          <span class="tag">Natural</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Chicha de Maíz</h3><img src="img/La chicha de maíz bebida típica de Nicaragua.jpg" alt="">
+          <p>Bebida fermentada tradicional elaborada con maíz. Presente en ceremonias indígenas y festividades populares del departamento.</p>
+          <span class="tag">Ancestral</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Cerveza Salva Vida</h3><img src="img/salvavidas-1.png" alt="">
+          <p>La cerveza más icónica de Honduras, producida en San Pedro Sula. Un orgullo local que se consume en todo el país y en la región.</p>
+          <span class="tag">Local</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Horchata de Morro</h3><img src="img/horchata-de-morro-1.jpg" alt="">
+          <p>Bebida refrescante elaborada con semilla de morro molida, agua y azúcar. Típica en mercados y festividades de toda Honduras.</p>
+          <span class="tag">Artesanal</span>
+        </div>
+      </div>
+      <div class="food-card reveal">
+        <div class="food-emoji"></div>
+        <div class="food-body">
+          <h3>Café Hondureño</h3><img src="img/cafe-Honduras-EFE-Gustavo-Amador.jpg" alt="">
+          <p>Honduras es uno de los mayores exportadores de café del mundo. En Cortés se disfruta del café negro fuerte como parte de la cultura diaria.</p>
+          <span class="tag">Cultura</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div style="background:var(--navy); padding: 0.1px 0;" id="folclore">
+  <section style="max-width:1100px; margin:0 auto;">
+    <div class="section-eyebrow reveal"><span style="color:var(--mint);">Expresión Cultural</span></div>
+    <h2 class="reveal" style="color:#fff;">Folclore y Tradiciones</h2>
+    <div class="divider reveal"></div>
+    <div class="two-col">
+      <div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Danza Garífuna (Punta)</h3>
+          <p style="color:rgba(255,255,255,0.75);">La Punta es el baile más representativo de la cultura garífuna. Es una danza de movimientos rápidos de caderas acompañada de tambores (garaón y segunda), maracas y caracoles. Declarada Patrimonio Inmaterial de la Humanidad por la UNESCO.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Baile del Yancunú</h3>
+          <p style="color:rgba(255,255,255,0.75);">Danza que recuerda la resistencia africana frente a los colonizadores. Los danzantes usan máscaras y trajes coloridos que representan a los soldados ingleses.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Feria Juniana (Feria de San Pedro Sula)</h3>
+          <p style="color:rgba(255,255,255,0.75);">Celebrada en junio, es la feria más grande de Honduras. Incluye desfiles, elección de reina, exposiciones industriales, conciertos y actividades culturales que duran varias semanas.</p>
+        </div>
+      </div>
+      <div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Música Garífuna</h3>
+          <p style="color:rgba(255,255,255,0.75);">El género musical garífuna mezcla ritmos africanos y caribes. El Paranda, el Hungu-hungu y la Wanaragua son géneros únicos de esta cultura. Los instrumentos principales son el tambor, las maracas y la guitarra.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Garifuna Settlement Day</h3>
+          <p style="color:rgba(255,255,255,0.75);">Cada 12 de abril se celebra el arribo de los Garífunas a las costas de Honduras. En Cortés se celebra con procesiones, danzas tradicionales, comida típica y rituales ancestrales.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3 style="color:var(--gold);"> Artesanías Locales</h3>
+          <p style="color:rgba(255,255,255,0.75);">Tejidos de palma, cerámica, máscaras de madera tallada y joyería artesanal. Los mercados de Omoa y Puerto Cortés ofrecen hermosas piezas hechas a mano por artesanos locales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<section id="etnias">
+  <div class="section-eyebrow reveal"><span>Diversidad Humana</span></div>
+  <h2 class="reveal">Etnias que habitan Cortés</h2>
+  <div class="divider reveal"></div>
+  <p class="lead reveal">Cortés es uno de los departamentos más diversos de Honduras, donde conviven múltiples pueblos con sus propias lenguas, tradiciones y cosmovisiones.</p>
+  <ul class="etnia-list">
+    <li class="reveal"> <div><strong>Mestizos</strong> — La mayoría de la población, resultado de la mezcla entre españoles e indígenas. Predominan en zonas urbanas como San Pedro Sula y Choloma.</div></li>
+    <li class="reveal"> <div><strong>Garífunas</strong> — Pueblo afrocaribeño descendiente de africanos y arahuacos del Caribe. Habitan principalmente en las comunidades costeras de Omoa y Puerto Cortés.</div></li>
+    <li class="reveal"> <div><strong>Maya Chortí</strong> — Pueblo indígena maya que habita en las zonas occidentales del departamento. Conservan prácticas agrícolas y espirituales ancestrales.</div></li>
+    <li class="reveal"> <div><strong>Lencas</strong> — Uno de los pueblos indígenas más numerosos de Honduras. Guardianes de tradiciones milenarias como la Comayagua Lenca y rituales de siembra.</div></li>
+    <li class="reveal"> <div><strong>Afrodescendientes e Inmigrantes</strong> — Comunidades de origen árabe, palestino y asiático que han contribuido al desarrollo comercial e industrial de San Pedro Sula desde el siglo XX.</div></li>
+  </ul>
+</section>
+
+
+<div style="background:var(--light); padding:0.1px 0;">
+  <section>
+    <div class="section-eyebrow reveal"><span>Vida Cultural</span></div>
+    <h2 class="reveal">Cultura de Cortés</h2>
+    <div class="divider reveal"></div>
+    <div class="two-col">
+      <div>
+        <div class="info-block reveal">
+          <h3> Museo de Antropología e Historia</h3>
+          <p>Ubicado en San Pedro Sula, alberga una de las colecciones arqueológicas más importantes de Honduras: piezas mayas, lencas y coloniales que narran siglos de historia.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3> Arte y Pintura Hondureña</h3>
+          <p>Cortés tiene una vibrante escena artística con galerías, murales urbanos y artistas que fusionan técnicas modernas con iconografía prehispánica y garífuna.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3>Arquitectura Colonial y Moderna</h3>
+          <p>La Catedral de San Pedro Sula, construida en el siglo XVIII, convive con modernos centros comerciales y rascacielos que hacen de SPS una ciudad de contrastes únicos.</p>
+        </div>
+      </div>
+      <div>
+        <div class="info-block reveal">
+          <h3> Fútbol: Pasión Nacional</h3>
+          <p>El Real España y el Marathón son los equipos más importantes del departamento. El Estadio Olímpico Metropolitano de San Pedro Sula es el más grande de Honduras.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3>Educación e Industria</h3>
+          <p>San Pedro Sula concentra la mayor actividad industrial del país. Alberga universidades importantes como la UNAH (campus San Pedro Sula), UNITEC y la UTH, formando profesionales de toda Honduras.</p>
+        </div>
+        <div class="info-block reveal">
+          <h3> Cultura Musical Diversa</h3>
+          <p>La punta garífuna, el merengue hondureño, la cumbia y el reggaetón coexisten con la música traditional marimba. San Pedro Sula es capital cultural y sede de festivales musicales nacionales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<section id="turismo">
+  <div class="section-eyebrow reveal"><span>Destinos Turísticos</span></div>
+  <h2 class="reveal">Turismo en Cortés</h2>
+  <div class="divider reveal"></div>
+  <p class="lead reveal">Desde playas vírgenes hasta reservas naturales y sitios históricos, Cortés ofrece experiencias únicas para todo tipo de viajero.</p>
+  <div class="turismo-grid">
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>Playas de Omoa</h3> <img src="img/carnaval-turistico-omoa-1024x576.jpg" alt="">
+      <p>Idílicas playas caribeñas rodeadas de vegetación tropical. El Fuerte de San Fernando de Omoa, construido por los españoles en el siglo XVIII, es Patrimonio Cultural.</p>
+    </div>
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>Puerto Cortés</h3> <img src="img/cortes. jpg.jpg" alt="">
+      <p>El puerto más importante de Centroamérica. Ofrece turismo náutico, históricas instalaciones portuarias y acceso a las Islas de la Bahía con un entorno natural impresionante.</p>
+    </div>
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>Lago de Yojoa</h3><img src="img/lagodeyojoa.jpg" alt="">
+      <p>El único lago natural de Honduras, ubicado en los límites de Cortés. Hogar de más de 400 especies de aves, ideal para el avistamiento, kayak, pesca y ecoturismo.</p>
+    </div>
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>Parque Nacional Cusuco</h3> <img src="img/parque-nacional-el-cusuco.jpg" alt="">
+      <p>Bosque nuboso de gran biodiversidad que alberga quetzales, jaguares y orquídeas. Sus senderos ecológicos son destino de científicos y amantes de la naturaleza de todo el mundo.</p>
+    </div>
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>San Pedro Sula</h3><img src="img/sps.jpg" alt="">
+      <p>La "Capital Industrial de Honduras": su centro histórico, zoológico metropolitano, museos, gastronomía y vida nocturna la convierten en una ciudad vibrante para explorar.</p>
+    </div>
+    <div class="turismo-card reveal">
+      <div class="t-icon"></div>
+      <h3>Cascadas de Pulhapanzak</h3><img src="img/cascadas.jpg" alt="" srcset="">
+      <p>Impresionante caída de agua de 43 metros sobre el río Lindo, cerca del Lago de Yojoa. Uno de los lugares más fotografiados y visitados de Honduras.</p>
+    </div>
+  </div>
+</section>
+
+
+<div style="background:var(--navy); padding:4rem 2rem;" id="ubicacion">
+  <div style="max-width:900px; margin:0 auto;">
+    <div class="section-eyebrow reveal"><span style="color:var(--mint);">Ubicación</span></div>
+    <h2 class="reveal" style="color:#e6dede; margin-bottom:1.5rem;">¿Dónde está Cortés?</h2>
+    <div class="map-box reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d483869.3!2d-88.2!3d15.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6621a9e6e7f0d9%3A0x5500e3e3e3e3e3e3!2sSan+Pedro+Sula%2C+Honduras!5e0!3m2!1ses!2sus!4v1623000000000"
+        allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      <p style="color:rgba(214, 44, 44, 0.6); font-size:0.85rem; margin-top:1rem;">
+         Cortés está ubicado en el norte de Honduras, en la región del Caribe. Su capital San Pedro Sula se encuentra a 58 km del Puerto Cortés y a 231 km de Tegucigalpa.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<footer>
+  <p><strong>Departamento de Cortés, Honduras</strong> </p>
+  <p style="margin-top:0.5rem;">Tierra de progreso, diversidad y cultura caribeña · Creado con orgullo hondureño 🇭🇳</p>
+</footer>
+
+<script>
+
+  function showTab(id) {
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+ 
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

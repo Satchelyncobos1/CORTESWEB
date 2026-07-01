@@ -1,0 +1,374 @@
+/* ============================================
+   CORTÉS, HONDURAS — Identidad visual
+   Paleta original conservada, hero renovado
+   con la Catedral de San Pedro Sula de fondo.
+   ============================================ */
+
+:root {
+  --navy:   #264b7e;
+  --teal:   #43adc5;
+  --sky:    #29406b;
+  --mint:   #5957d6;
+  --white:  #ffffff;
+  --black:  #0d0d0d;
+  --light:  #fbfeff;
+  --gold:   #eebe3b;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+html, body { margin: 0; padding: 0; overflow-x: hidden; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  /* background: var(--white); */
+  background-color: #0d0d0d;
+   background-image: url("https://fenixtravel.net/wp-content/uploads/2021/01/sanpedrosula-1536x864.jpg");
+  color: var(--black);
+  line-height: 0.9;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* ============ NAV ============ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(15, 30, 53, 0.78);
+  backdrop-filter: blur(10px);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.9rem 2.2rem;
+  border-bottom: 1px solid rgba(238, 190, 59, 0.25);
+  transition: background 0.3s ease;
+}
+nav .logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--gold);
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+nav ul { list-style: none; display: flex; gap: 1.6rem; flex-wrap: wrap; }
+nav ul a {
+  position: relative;
+  color: var(--white); text-decoration: none;
+  font-size: 0.78rem; font-weight: 500;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  transition: color 0.25s;
+  padding-bottom: 4px;
+}
+nav ul a::after {
+  content: ''; position: absolute; left: 0; bottom: 0;
+  width: 0; height: 2px; background: var(--gold);
+  transition: width 0.25s ease;
+}
+nav ul a:hover { color: var(--gold); }
+nav ul a:hover::after { width: 100%; }
+
+/* ============ HERO con la Catedral ============ */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15rem 2rem 5rem;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+  img{
+  width: 210px;
+  border-radius: 220px;
+
+}
+#hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: url("Catedral_San_Pedro_Apóstol_2021.jpg");
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+  transform: scale(1.08);
+  animation: heroZoom 18s ease-in-out infinite alternate;
+}
+
+#hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  max-width: fit-content;
+  background-color: #0d0d0d;
+  /* background: */
+    /* linear-gradient(180deg, rgba(13, 21, 38, 0.55) 0%, rgba(19, 35, 64, 0.72) 55%, rgba(17, 110, 73, 0.55) 100%); */
+}
+
+@keyframes heroZoom {
+  from { transform: scale(1.08); }
+  to   { transform: scale(1.18); }
+}
+
+.hero-badge {
+  background: rgba(238, 190, 59, 0.15);
+  color: var(--gold);
+  border: 1px solid rgba(238, 190, 59, 0.5);
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase;
+  padding: 0.4rem 1.3rem; border-radius: 999px;
+  margin-bottom: 1.6rem; display: inline-block;
+  backdrop-filter: blur(4px);
+}
+#hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(2.6rem, 7.5vw, 5.6rem);
+  color: #fdfcfc; line-height: 1.08;
+  text-shadow: 0 6px 40px rgba(0,0,0,0.55);
+}
+#hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+#hero p {
+  margin: 1.6rem auto 0; max-width: 600px;
+  color: rgba(255,255,255,0.88); font-size: 1.12rem; line-height: 1.75;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.4);
+}
+.hero-flags {
+  margin-top: 2.6rem;
+  font-size: 3rem; letter-spacing: 0.5rem;
+  filter: drop-shadow(0 4px 14px rgba(0,0,0,0.4));
+}
+
+/* indicador de scroll, detalle interactivo sutil */
+#hero::marker { content: none; }
+#hero .hero-badge ~ .hero-flags {}
+
+/* ============ STATS ============ */
+.stats-bar {
+  background: var(--navy);
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0;
+}
+.stat {
+  flex: 1 1 160px; min-width: 140px;
+  padding: 2.1rem 1.5rem; text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  transition: background 0.25s, transform 0.25s;
+}
+.stat:last-child { border-right: none; }
+.stat:hover { background: rgba(238,190,59,0.10); transform: translateY(-3px); }
+.stat .num {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 2.1rem; color: var(--gold);
+  display: block;
+}
+.stat .lbl {
+  font-size: 0.72rem; color: rgba(255,255,255,0.62);
+  text-transform: uppercase; letter-spacing: 1.5px;
+  margin-top: 0.35rem;
+}
+
+/* ============ SECCIONES GENERALES ============ */
+section { padding: 5.5rem 2rem; max-width: 1100px; margin: 0 auto; }
+
+.section-eyebrow {
+  display: flex; align-items: center; gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+.section-eyebrow span {
+  font-size: 0.7rem; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--teal); font-weight: 700;
+}
+.section-eyebrow::before {
+  content: ''; display: block;
+  width: 32px; height: 2px; background: var(--mint);
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  color: var(--navy); margin-bottom: 1rem; line-height: 1.15;
+}
+.lead {
+  font-size: 1.03rem; color: #444; line-height: 1.8;
+  max-width: 760px; margin-bottom: 2.6rem;
+}
+.divider {
+  width: 60px; height: 4px;
+  background: linear-gradient(90deg, var(--mint), var(--sky));
+  border-radius: 2px; margin: 1rem 0 2rem;
+}
+
+/* ============ MUNICIPIOS ============ */
+#municipios { max-width: 100%; }
+.muni-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem; margin-top: 2rem;
+}
+.muni-card {
+  background: #fff; border-radius: 10px; padding: 1.1rem 0.8rem;
+  text-align: center; font-size: 0.87rem; font-weight: 600;
+  color: var(--navy); border: 1px solid #d0e8f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  cursor: default;
+}
+.muni-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 22px rgba(14,92,110,0.18);
+  border-color: var(--mint);
+}
+.muni-card .icon { font-size: 1.5rem; display: block; margin-bottom: 0.4rem; }
+
+/* ============ GASTRONOMÍA / TABS ============ */
+.tabs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 2.2rem; }
+.tab-btn {
+  padding: 0.6rem 1.4rem; border-radius: 999px; border: 2px solid var(--sky);
+  background: transparent; color: var(--sky); font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: all 0.25s;
+}
+.tab-btn:hover { background: rgba(41,64,107,0.08); }
+.tab-btn.active {
+  background: var(--sky); color: #fff;
+  box-shadow: 0 8px 16px rgba(41,64,107,0.35);
+}
+.tab-content { display: none; }
+.tab-content.active {
+  display: block;
+  animation: fadeUp 0.45s ease;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+.food-card {
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  background: #fff; border: 1px solid #e0f0f5;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.food-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(14,92,110,0.18);
+}
+.food-card .food-emoji {
+  background: linear-gradient(135deg, var(--navy), var(--teal));
+  font-size: 3rem; text-align: center; padding: 1.6rem;
+}
+.food-card .food-body { padding: 1rem 1.2rem 1.5rem; }
+.food-card h3 { color: var(--navy); font-size: 1rem; margin-bottom: 0.4rem; }
+.food-card p { font-size: 0.85rem; color: #555; line-height: 1.65; }
+.tag {
+  display: inline-block; margin-top: 0.65rem;
+  background: var(--light); color: var(--teal);
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 1px;
+  padding: 0.25rem 0.65rem; border-radius: 999px; text-transform: uppercase;
+}
+
+/* ============ DOS COLUMNAS / FOLCLORE / CULTURA ============ */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+@media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+
+.info-block { margin-bottom: 1.9rem; }
+.info-block h3 {
+  color: var(--teal); font-size: 1rem; font-weight: 700;
+  margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;
+}
+.info-block p { font-size: 0.92rem; color: #444; line-height: 1.75; }
+
+/* ============ ETNIAS ============ */
+.etnia-list { list-style: none; margin-top: 1rem; }
+.etnia-list li {
+  display: flex; align-items: center; gap: 0.8rem;
+  padding: 0.85rem 1.1rem; border-radius: 8px; margin-bottom: 0.65rem;
+  background: #fff; border-left: 4px solid var(--mint);
+  font-size: 0.9rem; color: var(--navy); font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.etnia-list li:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 14px rgba(17,110,73,0.18);
+}
+
+/* ============ TURISMO ============ */
+.turismo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.turismo-card {
+  border-radius: 14px; background: var(--navy); color: #fff;
+  padding: 2.1rem 1.6rem;
+  border-bottom: 4px solid var(--mint);
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.turismo-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.25);
+}
+.turismo-card .t-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.turismo-card h3 { font-size: 1.1rem; margin-bottom: 0.6rem; color: var(--gold); }
+.turismo-card p { font-size: 0.88rem; color: rgba(255,255,255,0.75); line-height: 1.7; }
+
+/* ============ MAPA ============ */
+.map-box {
+  background: var(--navy); border-radius: 16px;
+  padding: 2rem; text-align: center;
+  border: 1px solid rgba(17,110,73,0.4);
+}
+.map-box iframe {
+  width: 100%; height: 380px;
+  border: none; border-radius: 10px;
+}
+
+/* ============ FOOTER ============ */
+footer {
+  background: var(--navy); color: rgba(255,255,255,0.6);
+  text-align: center; padding: 2.6rem 2rem;
+  font-size: 0.85rem; border-top: 2px solid var(--mint);
+}
+footer strong { color: var(--gold); }
+
+/* ============ ANIMACIÓN AL HACER SCROLL ============ */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ============ ACCESIBILIDAD: foco visible ============ */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* ============ MOVIMIENTO REDUCIDO ============ */
+@media (prefers-reduced-motion: reduce) {
+  #hero::before { animation: none; }
+  .reveal { transition: none; opacity: 1; transform: none; }
+}
+
+/* ============ RESPONSIVE NAV ============ */
+@media (max-width: 640px) {
+  nav { flex-direction: column; gap: 0.6rem; padding: 0.8rem 1.2rem; }
+  nav ul { gap: 0.9rem; justify-content: center; }
+  #hero { padding-top: 11rem; }
+} 
